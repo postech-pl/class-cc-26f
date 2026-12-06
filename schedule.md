@@ -19,9 +19,9 @@
 | 10/27 | —                         | _**Midterm Exam (19:00—22:00)**_                  |     |
 | 10/29 | —                         | _No Class (Midterm Week)_                         |     |
 | 11/3  | Functions                 | Polynomial Approximation                          |     |
-| 11/5  |                           | Minmax Polynomials (Definitions, Existence)       |     |
-| 11/10 |                           | Minmax Polynomials (Uniqueness, Finite Sets)      |     |
-| 11/12 |                           | Minmax Polynomials (Remez Algorithm)              |     |
+| 11/5  |                           | Minimax Polynomials (Definitions, Existence)      |     |
+| 11/10 |                           | Minimax Polynomials (Uniqueness, Finite Sets)     |     |
+| 11/12 |                           | Minimax Polynomials (Remez Algorithm)             |     |
 | 11/17 |                           | Range Reduction (Examples)                        |     |
 | 11/19 |                           | Range Reduction (Implementations)                 |     |
 | 11/24 | Derivatives               | Derivatives + Numerical Differentiation           | HW3 |
