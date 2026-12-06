@@ -23,8 +23,8 @@
 | 11/10 |                           | Minmax Polynomials (Algorithms)                  |     |
 | 11/12 |                           | Range Reduction (Examples)                       |     |
 | 11/17 |                           | Range Reduction (Implementations)                |     |
-| 11/19 | Derivatives               | Classical Differentiation (Numerical Methods)    |     |
-| 11/24 |                           | Classical Differentiation (Symbolic Methods)     |     |
+| 11/19 | Derivatives               | Derivatives + Numerical Differentiation          |     |
+| 11/24 |                           | Symbolic Differentiation                         |     |
 | 11/26 |                           | Automatic Differentiation (Forward/Reverse Mode) |     |
 | 12/1  |                           | Automatic Differentiation (Recent Results)       | HW4 |
 | 12/3  | —                         | _No Class (University Anniversary)_              |     |
