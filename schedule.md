@@ -26,7 +26,7 @@
 | 11/19 |                           | Range Reduction (Implementations)                 |     |
 | 11/24 | Derivatives               | Derivatives + Numerical Differentiation           | HW3 |
 | 11/26 |                           | Symbolic Differentiation                          |     |
-| 12/1  |                           | Automatic Differentiation (Forward/Reverse Mode)  |     |
+| 12/1  |                           | Automatic Differentiation                         |     |
 | 12/3  | —                         | _No Class (University Anniversary)_               |     |
 | 12/8  | Distributions & Integrals | Random Numbers                                    | HW4 |
 | 12/10 |                           | Sampling (Inversion/Transformation Methods)       |     |
