@@ -29,8 +29,8 @@
 | 12/1  |                           | Automatic Differentiation                         |     |
 | 12/3  | —                         | _No Class (University Anniversary)_               |     |
 | 12/8  | Distributions & Integrals | Random Numbers                                    | HW4 |
-| 12/10 |                           | Sampling (Inversion/Transformation Methods)       |     |
-| 12/15 |                           | Sampling (Rejection/Mixture Methods)              |     |
+| 12/10 |                           | Sampling (Inversion Sampling)                     |     |
+| 12/15 |                           | Sampling (Transformation/Rejection Sampling)      |     |
 | 12/17 |                           | Integration + Course Review                       |     |
 | 12/22 | —                         | _**Final Exam (19:00—22:00)**_                    |     |
 | 12/24 | —                         | _No Class (Final Week)_                           |     |
